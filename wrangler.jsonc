@@ -1,0 +1,8 @@
+{
+  "name": "key",
+  "compatibility_date": "2026-12-24",
+  "assets": { "directory": "./public" },
+  "routes": [
+    { "pattern": "frogapp.net/key", "zone_name": "frogapp.net" }
+  ]
+}
