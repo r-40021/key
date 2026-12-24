@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>age public key</title>
+<style>
+:root { color-scheme: light dark; --line: light-dark(#d4d4d4, #444); --hover: light-dark(#f0f0f0, #2a2a2a); --ok: light-dark(#15803d, #4ade80); }
+body { margin: 0; min-height: 100vh; min-height: 100dvh; display: grid; place-content: center; grid-template-columns: minmax(0, 36rem); gap: 1rem; padding: 1.5rem; box-sizing: border-box; font: 1rem/1.5 system-ui, sans-serif; }
+.key { display: flex; align-items: center; border: 1px solid var(--line); border-radius: 8px; }
+code { flex: 1; min-width: 0; padding: .75rem 1rem; overflow-x: auto; scrollbar-width: thin; white-space: nowrap; font: .9375rem ui-monospace, Menlo, Consolas, monospace; }
+button { flex: none; display: grid; place-items: center; width: 44px; height: 44px; margin: 2px; padding: 0; border: 0; border-radius: 6px; background: none; color: inherit; cursor: pointer; }
+button:hover { background: var(--hover); }
+svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.done, .copied .copy { display: none; }
+.copied .done { display: block; stroke: var(--ok); }
+a { justify-self: center; color: inherit; font-size: .875rem; }
+</style>
+</head>
+<body>
+<div class="key">
+<code id="key" tabindex="0">age1pq1sczuftjmht9zcz4xf2hly3nepwsyyvgf4ts8z9de6u4xy59uvd2fl4vfj53gjs3wpqwnwx9pvs5gth6653s5hvfykaewwvd2v4dpxvf8wlls9tfyqawzny2lnjarjsk3k493nnxqjaym9f2wm9xfenre57knwt07xesretx09lnktjpqkhwsvmwnq372twal254ek4npv6x0xzryrwgjnqz440zmw23yvgnvx420md2f0fwyrdfpaep3r55ytrnkw2av335ez0wqeanhhphjwzu9tglyjzq4q4ggv7qr5vx20ygxczvscsr83ejztzmzvwstrz2w2kl50c4vnffq2x4zfq6dgxzdn92s2zre5nv3jle9xc8q54szedccgum242em4gszd2upvgazqzz78avn4yn88gpppmxj2ht3wwuykwgau3su7p0n8l5szza8w9qsx4xvttgzacpmzj9dcfk0yuk465v5nxf6jluerugvrvst28rvk6tknj6msyjc49wwpt86xv2zm0zl4fufx39kgkwp8xtamdhd92fgjpqqtw66rrhvclfhuzwlc3mzlnsec5k9e8mcwgp0cd03zymfwlmp0vrfydzmjtk5zcksme3t49n6xn2szh6yqu8qs4h94u3ze66umz6f40f82unr64ahcctuztc4x4sfdnlhxv400w8wsmpneem4r7pvwmesrypet2vp9ry63udpjdkf9p88ryqw6a23xf4n5kqj9lr6dszcwyjhku0euyv4pmxztvw8r3xuswhdxduj8dvm249pwelyf4qdvqvlvdtyhw6xedc9cm4ct7gcgkd64qydp74eu47ygj79su9adsxrs7rhuy52zp4cp9gktchktp0vs4537zdq0hrk27xetvujzp6fhfrw8gj0qwpzwkhukq699q0l6y78k75rf0mf6dz5kret987yqv5ppffppcg49mz2d3x2fsdgxzxu8ptk02wpsafk0d8kh33u5ge3zpw9p7spsmxneg0f2ydaq4zqlctznjak7ts48nn65s8maypk0v5ae59gapqfxte33v2ljtysza5jqf6mqtnn0xgh3z4c0s68uqsqcq5pq26mtdecqluuzu4dxapq55pvjnpf2mkrknm549sf25vy9uv40y9mfxx5kl6yx2htv7fgyy46e9dxvzhdd0wrj7p8y7dv4qvf7klfvx6yxsh7egfpay4grgek0te9qsvlzk7smg446gfudkf9slwe56nar8q7fvszaqyzh7nksfjs4xs4jm9zmf0xu8q64pq2z56fqyldz6kcfgyyatrawwzp2fzvvs38g6yjnzn2uxrqftzt6c3pe4ha02wrmgc6efa4zy4etr86fgzcc4rmux3zyc6qz3w990ycfggrx4fvkl9lrw4rzu5eam3p04at9f2rwvhgnyjr9fapaz5uw90gfdeaa9cacvwva73xe48v0cwyvdv39sz3qeyheg369mc2rn3pvnh8ff97czfvce6jrgwmwwc8cd7wrpggrjjv0tczftnxqr9mr0hjvddthzn6gnss0zce0m265rtlcssjye6trg2ql042sll2ymerjwp0kufwqza4estkqm97wrvq4rrlszwfr2e56z0yruq0sxfmz5jyre629ta29fqc0z4h8vljhw5nl3vm2z5sc2lx0jtgycxys5pfncyjdz9z9eksjmt05ytlhfmgw7dfmcvtvv3pqg7zz70r2v0aksnapyxz07t8v0cg55wfegeer2qs9duua65q5f0ng3656cu06vqufmeruw3ecr5lz2tac4eal5nsy6r98s8e047lq2xfrw6ps49djdhgpcszu9n774mlp70rdjvhw46y9agquzmxlx7ddv5ugykcapfgntckp0fpd3puy8fzlrvudutyt2d9yl28jd3dsfd3qj7eqvj9emmv</code>
+<button type="button" id="copy" aria-label="Copy public key" title="Copy">
+<svg class="copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg>
+<svg class="done" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>
+</button>
+</div>
+<a href="https://github.com/FiloSottile/age">age docs</a>
+<script>
+const button = document.getElementById("copy");
+const key = document.getElementById("key");
+let timer;
+button.addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText(key.textContent);
+  } catch {
+    getSelection().selectAllChildren(key);
+    return;
+  }
+  button.classList.add("copied");
+  button.setAttribute("aria-label", "Copied");
+  clearTimeout(timer);
+  timer = setTimeout(() => {
+    button.classList.remove("copied");
+    button.setAttribute("aria-label", "Copy public key");
+  }, 2000);
+});
+</script>
+</body>
+</html>
